@@ -12,3 +12,12 @@ func writeStr(x, y int, str string, fg, bg termbox.Attribute) {
 	}
 }
 
+// @impl indexOf
+func indexOf[T comparable](xs []T, x T) int {
+	for i, v := range xs {
+		if x == v {
+			return i
+		}
+	}
+	return -1
+}

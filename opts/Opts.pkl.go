@@ -35,6 +35,8 @@ type Opts struct {
 	Snax int `pkl:"snax"`
 
 	LenGain int `pkl:"lenGain"`
+
+	Train bool `pkl:"train"`
 }
 
 // LoadFromPath loads the pkl module at the given path and evaluates it into a Opts

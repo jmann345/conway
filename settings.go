@@ -29,6 +29,7 @@ type Cfg struct {
 	portals bool
 	snax    int
 	lenGain int
+    train   bool
 }
 
 func initConfig(opts *opts.Opts) (UX, Cfg) {
@@ -58,6 +59,10 @@ func initConfig(opts *opts.Opts) (UX, Cfg) {
 			switch opts.FoodSkin {
 			case "gopher":
 				return ''
+            case "money":
+                return '$'
+            case "fakemoney":
+                return '€'
 			default: //TODO: Add more food skins
 				return ' '
 			}
@@ -78,6 +83,7 @@ func initConfig(opts *opts.Opts) (UX, Cfg) {
 		speed:   time.Duration(opts.Speed),
 		snax:    opts.Snax, // init extra food on map
 		portals: opts.Portals,
+        train: opts.Train,
 
 		// TODO: uncomment line below
 		// lenGain int
